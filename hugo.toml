@@ -3,3 +3,6 @@ title = "Angsana House Research"
 [params]
 author = "Chai B"
 description = "Independent fundamental equity research, valuation notes, and special situations."
+
+[params.homeInfoParams]
+Title = " "
