@@ -3,12 +3,33 @@ media:
   output: /images
 
 content:
+  - name: settings
+    label: Homepage & Site Settings
+    type: file
+    path: hugo.toml
+    format: toml
+    fields:
+      - { name: title, label: Site Title, type: string }
+      - name: params
+        label: Homepage & Appearance
+        type: object
+        fields:
+          - { name: author, label: Default Author Name, type: string }
+          - { name: description, label: Site Tagline, type: string }
+          - name: homeInfoParams
+            label: Homepage Welcome Banner
+            type: object
+            fields:
+              - { name: Title, label: Welcome Heading, type: string }
+              - { name: Content, label: Welcome Bio / Intro, type: text }
+
   - name: posts
     label: Research Notes
     type: collection
     path: content/posts
     fields:
       - { name: title, label: Title, type: string, required: true }
+      - { name: author, label: Author, type: string, default: "Chai Bin" }
       - { name: date, label: Date, type: date, required: true }
       - { name: draft, label: Draft, type: boolean, default: false }
       - { name: tags, label: Sectors & Tags, type: string, list: true }
