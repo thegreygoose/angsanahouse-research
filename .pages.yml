@@ -1,6 +1,15 @@
-﻿media:
-  input: static/images
-  output: /images
+media:
+  - name: images
+    label: Charts & Images
+    input: static/images
+    output: /images
+    extensions: [jpg, jpeg, png, gif, svg, webp]
+  - name: reports
+    label: PDF Research Reports
+    input: static/reports
+    output: /reports
+    extensions: [pdf]
+
 content:
   - name: settings
     label: Homepage & Site Settings
@@ -21,6 +30,7 @@ content:
               - { name: name, label: Author Name, type: string }
               - { name: headline, label: Headline, type: string }
               - { name: bio, label: Short Bio, type: text }
+
   - name: posts
     label: Research Notes
     type: collection
@@ -31,5 +41,6 @@ content:
       - { name: draft, label: Draft, type: boolean, default: false }
       - { name: summary, label: Card Summary, type: text }
       - { name: tags, label: Sectors & Tags, type: string, list: true }
-      - { name: featureimage, label: Cover / Lead Chart Image, type: image }
-      - { name: body, label: Memo Body, type: rich-text }
+      - { name: featureimage, label: Cover / Lead Chart Image, type: image, options: { media: images } }
+      - { name: report_pdf, label: PDF Report Attachment, type: file, options: { media: reports } }
+      - { name: body, label: Memo Body, type: rich-text, options: { media: images } }
