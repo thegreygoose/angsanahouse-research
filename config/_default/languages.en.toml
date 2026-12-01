@@ -1,0 +1,15 @@
+﻿disabled = false
+languageCode = "en-sg"
+languageName = "English"
+weight = 1
+title = "Angsana House Research"
+[params]
+  displayName = "EN"
+  isoCode = "en"
+  rtl = false
+  dateFormat = "2 January 2006"
+  description = "Independent fundamental equity research, valuation notes, and special situations."
+[params.author]
+  name = "Chai Bin"
+  headline = "Fundamental Equity Research & Special Situations"
+  bio = "Independent capital allocation studies, valuation notes, and Asian event-driven research."

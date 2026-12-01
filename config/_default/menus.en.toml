@@ -1,0 +1,12 @@
+﻿[[main]]
+  name = 'Research Notes'
+  pageRef = 'posts'
+  weight = 10
+[[main]]
+  name = 'Sectors & Tags'
+  pageRef = 'tags'
+  weight = 20
+[[main]]
+  name = 'About'
+  pageRef = 'about'
+  weight = 30
